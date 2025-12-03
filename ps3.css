@@ -1,0 +1,44 @@
+body{
+    background-color: #efeda9;
+    color: #c07878;
+    font-family: Arial, sans-serif;
+    padding:20px;
+    border-radius: 10px;
+    width: 100%;
+}
+input , select , button{
+    margin: 10px 0;
+    padding: 8px;
+   
+    width: 100%;
+}
+button{
+    background-color: #c07878;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: #a97157 5px 5px 5px 5px;
+    border-radius: 40px;
+
+
+}
+button:hover{
+    background-color: #7a2e2e;
+    
+}
+footer{
+    text-align: center;
+    margin-top: 450px;
+    background-color: antiquewhite;
+    
+}
+h1{
+    text-align: center;
+    font: italic bold 24px/2 Arial;
+}
+#result{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+}
